@@ -11,4 +11,8 @@ with tf.device("/GPU:0"):
 print("Result device:", c.device)
 print("GPU computation successful!")
 
-source .venv-linux/bin/activate
+# source .venv-linux/bin/activate
+
+# cd "/mnt/c/Users/bilal/Desktop/DEEP LEARNING"
+# source .venv-linux/bin/activate
+# code .
