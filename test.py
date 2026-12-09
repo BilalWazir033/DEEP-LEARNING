@@ -10,3 +10,5 @@ with tf.device("/GPU:0"):
 
 print("Result device:", c.device)
 print("GPU computation successful!")
+
+source .venv-linux/bin/activate
